@@ -1,0 +1,6 @@
+{
+  "name": "Kumpul",
+  "description": "Aplikasi buat ngatur nongkrong bareng circle: voting tempat, cocokin jadwal, patungan otomatis, dan bikin plan yang beneran jadi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
